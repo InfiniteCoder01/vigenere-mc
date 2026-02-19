@@ -1,0 +1,5 @@
+execute store result storage vigenere:data a int 1 run data get entity @p Pos[0]
+execute store result storage vigenere:data b int 1 run data get entity @p Pos[2]
+function vigenere:pair2key with storage vigenere:data
+data remove storage vigenere:data a
+data remove storage vigenere:data b

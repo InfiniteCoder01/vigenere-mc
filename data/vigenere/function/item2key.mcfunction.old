@@ -1,0 +1,1 @@
+$data modify storage vigenere:data key set string block $(x) $(y) $(z) Items[0].components.minecraft:custom_name
